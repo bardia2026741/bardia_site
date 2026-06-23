@@ -1,0 +1,13 @@
+*{margin:0;padding:0;}
+body{
+background-image:url("rocky.jpg");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+height:100vh;
+font-family:Arial,sans-serif;
+color:white;
+text-align:center;
+}
+h1{margin-top:80px;font-size:50px;text-shadow:2px 2px 5px black;}
+p{margin-top:20px;font-size:32px;text-shadow:2px 2px 5px black;}
